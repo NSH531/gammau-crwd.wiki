@@ -1,4 +1,4 @@
-=== gammau-crwd ===
+= gammau-crwd =
 
 == Description ==
 
@@ -20,6 +20,7 @@ To install and set up the '''gammau-crwd''' application, follow the steps below:
 ### <pre>source env/bin/activate</pre>
 # Install the project dependencies:
 ## <pre>pip install -r requirements.txt</pre>
+# Rename '''example.settings.py''' to '''settings.py''' in the '''app''' directory.
 # Run database migrations:
 ## <pre>python manage.py migrate</pre>
 # Start the development server:
