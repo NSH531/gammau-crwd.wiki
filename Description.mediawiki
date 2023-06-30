@@ -50,9 +50,9 @@ If you encounter any issues or have questions about the '''gammau-crwd''' applic
 
 == Credits ==
 
-The '''gammau-crwd''' application is developed and maintained by [Your Name]. Special thanks to the [CrowdStrike FalconPy library](https://github.com/CrowdStrike/falconpy) for providing the real-time response functionality.
+The '''gammau-crwd''' application is developed and maintained by [netanel](mailto:nsh531@gmail.com). Special thanks to the [CrowdStrike FalconPy library](https://github.com/CrowdStrike/falconpy) for providing the real-time response functionality.
 
 == Additional Resources ==
 
-* [[Documentation|https://github.com/your-repository-url/wiki/Documentation]]
-* [[FAQ|https://github.com/your-repository-url/wiki/FAQ]]
+* [[Documentation|https://github.com/NSH531/gammau-crwd/wiki/Documentation]]
+* [[FAQ|https://github.com/NSH531/gammau-crwd/wiki/FAQ]]
