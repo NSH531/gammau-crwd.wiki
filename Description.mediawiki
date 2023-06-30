@@ -1,7 +1,3 @@
-= gammau-crwd =
-
-== Description ==
-
 The '''gammau-crwd''' is a Django web application that integrates with the CrowdStrike FalconPy library to execute scripts on remote hosts. This page provides documentation and information to help you understand and use the '''gammau-crwd''' application effectively.
 
 == Installation ==
